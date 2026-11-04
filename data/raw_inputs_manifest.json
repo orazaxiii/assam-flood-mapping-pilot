@@ -1,0 +1,26 @@
+[
+  {
+    "scene": "A",
+    "file": "2025-12-28-00_00_2025-12-28-23_59_Sentinel-1_IW_VV_VH_VV_(Raw)(1).tiff",
+    "sha256": "522cba2028642c437ffa95b2647b3afcafd3f2c05c052f1f3b06a5a1b7e6d673",
+    "outside_district_export_ha": 0.0
+  },
+  {
+    "scene": "B",
+    "file": "2026-07-03-00_00_2026-07-03-23_59_Sentinel-1_IW_VV_VH_VV_(Raw)(1).tiff",
+    "sha256": "d039cb61d4301ab9134e25b1b14ec61dd22dadb1e3a99807d09c687fd5c96ac4",
+    "outside_district_export_ha": 0.0
+  },
+  {
+    "scene": "C",
+    "file": "2026-07-15-00_00_2026-07-15-23_59_Sentinel-1_IW_VV_VH_VV_(Raw)(1).tiff",
+    "sha256": "a29186c9daaed2b84892345800ff7a47011d1e810d525c5244840bf1df8a8e24",
+    "outside_district_export_ha": 0.0
+  },
+  {
+    "scene": "D",
+    "file": "2026-07-27-00_00_2026-07-27-23_59_Sentinel-1_IW_VV_VH_VV_(Raw)(1).tiff",
+    "sha256": "81e85a63cb8df2d2637c535495d19a7e85ccc06aaba21f335bc5f6840e2d065c",
+    "outside_district_export_ha": 0.0
+  }
+]
