@@ -1,0 +1,5 @@
+date,satellite_area_ha,definition,flagged_cells,flagged_whole_square_ha,DRIMS_crop_area_submerged_ha
+2025-12-28,,"Reference observation, not a zero flood measurement",,,
+2026-07-03,4430.2208365461065,"B minus A, excludes December only",,,
+2026-07-15,5900.870536837184,Candidate increase excluding both December and 3 July,49,1225,20.42
+2026-07-27,17072.281734072454,Candidate increase excluding both December and 3 July,509,12725,13413.5

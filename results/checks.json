@@ -1,0 +1,42 @@
+{
+  "checked_on": "2026-11-04",
+  "scope": "Packaged classification counts, ledger reconciliation, grid CSV flags, histogram count totals and river mask overlaps. Full geospatial pipeline was not rerun in this packaging environment.",
+  "results": {
+    "C": {
+      "class_pixel_counts": {
+        "0": 2786243,
+        "1": 1609511,
+        "2": 15,
+        "3": 4870,
+        "4": 49220,
+        "5": 65559,
+        "6": 19792
+      },
+      "candidate_area_ha": 5900.870536837184,
+      "flagged_cells": 49,
+      "ledger_reconciles": true,
+      "river_area_ha": 1781.4492238301614
+    },
+    "D": {
+      "class_pixel_counts": {
+        "0": 2786243,
+        "1": 1485242,
+        "2": 15,
+        "3": 5023,
+        "4": 49220,
+        "5": 189674,
+        "6": 19793
+      },
+      "candidate_area_ha": 17072.281734072454,
+      "flagged_cells": 509,
+      "ledger_reconciles": true,
+      "river_area_ha": 1781.5392323802741
+    }
+  },
+  "histogram_bins": 512,
+  "histogram_measured_pixels": 1748966,
+  "Brahmaputra_Dikhou_overlap_pixels": 115,
+  "river_union_counts_overlaps_once": true,
+  "Disang_Burhi_Dihing_exclusive_of_each_other_and_original_union": true,
+  "scientific_accuracy": "Internal consistency checks, not field validation."
+}
