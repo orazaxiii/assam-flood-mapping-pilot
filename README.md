@@ -1,4 +1,4 @@
-# Assam flood pilot
+# Assam Flood Mapping Pilot
 
 Omar Raza | Assam, India | July 2026 observations
 
