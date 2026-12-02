@@ -1,4 +1,4 @@
-# Sivasagar flood pilot
+# Assam flood pilot
 
 Omar Raza | Assam, India | July 2026 observations
 
