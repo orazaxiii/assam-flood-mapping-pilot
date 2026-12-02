@@ -1,16 +1,18 @@
-# Assam flood satellite and ground report audit
+# Sivasagar flood pilot
 
-Omar Raza | Sivasagar district, Assam | July 2026 observations
+Omar Raza | Assam, India | July 2026 observations
 
-This opportunity audit tests how satellite radar could help surveyors identify places worth investigating and strengthen checks on flood reporting. It is a research prototype using fixed rules, with field verification required before any damage or compensation decision.
+After a flood, which fields should teams visit first? We compared free satellite radar images with farmland maps to identify 16 places for field checks. Two appeared on all three farmland shortlists. Their centre pins help local teams plan where to begin. Farmers and field teams can establish what was planted, when water arrived and what damage occurred.
 
 ## Start here
 
-1. [Project brief](docs/Assam_Flood_Audit_Brief.docx): the question, findings and proposed use.
-2. [Presentation](docs/Assam_Flood_Audit_Deck.pptx): maps, comparisons and workflow.
-3. [Working methods](docs/Assam_Flood_Audit_Methods.docx): calculations, rules and limitations.
-4. [Results guide](results/README.md): numerical outputs and data fields.
-5. [Input and reproduction guide](data/README.md): sources and how to reproduce the analysis.
+- [Two-page introduction](docs/Pilot_Public_Brief.docx)
+- [Public presentation](docs/Pilot_Public_Deck.pptx)
+- [Technical findings](docs/Pilot_Technical_Brief.docx)
+- [Technical presentation](docs/Pilot_Technical_Deck.pptx)
+- [Methods and agricultural comparisons](docs/Pilot_Methods.docx)
+- [Survey workbook with all 16 map pins](results/survey/Survey_16.xlsx)
+- [Results guide](results/README.md) and [reproduction guide](data/README.md)
 
 ## Principal results
 
@@ -28,7 +30,7 @@ The 3 July signal overlaps 2021 cropland by 58.5%. Wet paddy and earlier floodin
 
 Four supplied Sentinel 1 VV exports, identified in the project as ascending relative Orbit 143, cover 28 December 2025 and 3, 15 and 27 July 2026. A working threshold below −17 dB selects water like pixels. Four partial river masks label December water associated with Brahmaputra, Dikhou, Disang and Burhi Dihing. The automatic Otsu suggestion near −13.56 dB is a sensitivity comparison only.
 
-The classification uses approximately 30 metre pixels. Each eligible 500 metre square is flagged only if strictly more than half of its valid district pixels are candidates. An unflagged square does not establish absence of flooding. Ranking and learned AI models are proposed extensions, not implemented outputs.
+The classification uses approximately 30 metre pixels. Each eligible 500 metre square is flagged only if strictly more than half of its valid district pixels are candidates. An unflagged square does not establish absence of flooding. We ranked the 509 flagged squares by the area of possible water overlapping ESA cropland. Esri and Google Dynamic World supplied two further farmland maps. See the [509-square comparison](results/survey/Sivasagar_509_Cell_Cropland_Comparison.csv). Run `python src/check_survey_shortlist.py` to recover the 16 IDs and two first checks from the saved rankings.
 
 ## Evidence and scope
 

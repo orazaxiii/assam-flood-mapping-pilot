@@ -22,9 +22,6 @@
 - **`data/river_guides/Burhi_Dihing_WGS84.geojson`**: Mapped river guide, in longitude and latitude, retained from OpenStreetMap.
 - **`data/river_guides/Dikhou_WGS84.geojson`**: Mapped river guide, in longitude and latitude, retained from OpenStreetMap.
 - **`data/river_guides/Disang_WGS84.geojson`**: Mapped river guide, in longitude and latitude, retained from OpenStreetMap.
-- **`docs/Assam_Flood_Audit_Brief.docx`**: The final project brief.
-- **`docs/Assam_Flood_Audit_Deck.pptx`**: Final presentation, including editable classification maps and comparison chart.
-- **`docs/Assam_Flood_Audit_Methods.docx`**: The final detailed method, calculations and limitations.
 - **`figures/B_minus_A_isolated.png`**: The July 3 signal and its retained land cover overlay.
 - **`figures/B_minus_A_worldcover_overlay.png`**: The July 3 signal and its retained land cover overlay.
 - **`figures/Brahmaputra_river_review.png`**: River attribution figure used in Slide 5.
@@ -57,3 +54,14 @@
 
 - **`FILE_GUIDE.md`**: this plain language inventory.
 - **`FILE_MANIFEST.csv`**: file sizes and fingerprints for checking downloads.
+
+## Pilot documents and survey files
+
+- [Two-page introduction](docs/Pilot_Public_Brief.docx)
+- [Public presentation](docs/Pilot_Public_Deck.pptx)
+- [Technical findings](docs/Pilot_Technical_Brief.docx)
+- [Technical presentation](docs/Pilot_Technical_Deck.pptx)
+- [Methods and agricultural comparisons](docs/Pilot_Methods.docx)
+- [Survey workbook](results/survey/Survey_16.xlsx) — visit categories, coordinates and centre pins.
+- [Comparison table](results/survey/Sivasagar_509_Cell_Cropland_Comparison.csv) — crop overlap and map-specific rank for each flagged square.
+- [Shortlist check](src/check_survey_shortlist.py) — reads the comparison table and prints the 16 locations.
