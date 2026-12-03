@@ -33,7 +33,7 @@ The 3 July signal overlaps 2021 cropland by 58.5%. Wet paddy and earlier floodin
 
 Four supplied Sentinel 1 VV exports, identified in the project as ascending relative Orbit 143, cover 28 December 2025 and 3, 15 and 27 July 2026. A working threshold below −17 dB selects water like pixels. Four partial river masks label December water associated with Brahmaputra, Dikhou, Disang and Burhi Dihing. The automatic Otsu suggestion near −13.56 dB is a sensitivity comparison only.
 
-The classification uses approximately 30 metre pixels. Each eligible 500 metre square is flagged only if strictly more than half of its valid district pixels are candidates. An unflagged square does not establish absence of flooding. We ranked the 509 flagged squares by the area of possible water overlapping ESA cropland. Esri and Google Dynamic World supplied two further farmland maps. See the [509-square comparison](results/survey/Sivasagar_509_Cell_Cropland_Comparison.csv). Run `python src/check_survey_shortlist.py` to recover the 16 IDs and two first checks from the saved rankings.
+The classification uses pixels from the supplied Sentinel‑1 exports, each approximately 30 m × 30 m (900 m²). Each eligible 500 metre square is flagged only if strictly more than half of its valid district pixels are candidates. An unflagged square does not establish absence of flooding. We ranked the 509 flagged squares by the area of possible water overlapping ESA cropland. Esri and Google Dynamic World supplied two further farmland maps. See the [509-square comparison](results/survey/Sivasagar_509_Cell_Cropland_Comparison.csv). Run `python src/check_survey_shortlist.py` to recover the 16 IDs and two first checks from the saved rankings.
 
 ## Evidence and scope
 
