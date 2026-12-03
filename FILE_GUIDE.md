@@ -1,0 +1,68 @@
+# Assam Flood Mapping Pilot file guide
+
+- **`LICENSE_NOTES.md`**: Explains attribution and distinguishes public access from permission to reuse everything.
+- **`README.md`**: The project landing page and suggested reading order.
+- **`data/README.md`**: Where the inputs came from, how to obtain raw images and what the code can reproduce.
+- **`data/SOURCES.md`**: Links and dates for the satellite, land cover, government and news sources.
+- **`data/boundaries/Charaideo_UTM46N.geojson`**: District boundary used by the maps, in UTM metres.
+- **`data/boundaries/Sivasagar_UTM46N.geojson`**: District boundary used by the maps, in UTM metres.
+- **`data/masks/Brahmaputra_mask.tif`**: Raster marking December pixels attributed to this river.
+- **`data/masks/Brahmaputra_mask_UTM46N.geojson`**: The same selected river area as editable geographic polygons.
+- **`data/masks/Burhi_Dihing_mask.tif`**: Raster marking December pixels attributed to this river.
+- **`data/masks/Burhi_Dihing_mask_UTM46N.geojson`**: The same selected river area as editable geographic polygons.
+- **`data/masks/Dikhou_mask.tif`**: Raster marking December pixels attributed to this river.
+- **`data/masks/Dikhou_mask_UTM46N.geojson`**: The same selected river area as editable geographic polygons.
+- **`data/masks/Disang_mask.tif`**: Raster marking December pixels attributed to this river.
+- **`data/masks/Disang_mask_UTM46N.geojson`**: The same selected river area as editable geographic polygons.
+- **`data/osm/Charaideo.json`**: Retained OpenStreetMap source snapshot, using longitude and latitude coordinates.
+- **`data/osm/Sivasagar.json`**: Retained OpenStreetMap source snapshot, using longitude and latitude coordinates.
+- **`data/osm/rivers.json`**: Retained OpenStreetMap source snapshot, using longitude and latitude coordinates.
+- **`data/raw_inputs_manifest.json`**: Exact satellite filenames and checksums for matching the separate input archive.
+- **`data/river_guides/Brahmaputra_WGS84.geojson`**: Mapped river guide, in longitude and latitude, retained from OpenStreetMap.
+- **`data/river_guides/Burhi_Dihing_WGS84.geojson`**: Mapped river guide, in longitude and latitude, retained from OpenStreetMap.
+- **`data/river_guides/Dikhou_WGS84.geojson`**: Mapped river guide, in longitude and latitude, retained from OpenStreetMap.
+- **`data/river_guides/Disang_WGS84.geojson`**: Mapped river guide, in longitude and latitude, retained from OpenStreetMap.
+- **`figures/B_minus_A_isolated.png`**: The July 3 signal and its retained land cover overlay.
+- **`figures/B_minus_A_worldcover_overlay.png`**: The July 3 signal and its retained land cover overlay.
+- **`figures/Brahmaputra_river_review.png`**: River attribution figure used in Slide 5.
+- **`figures/Burhi_Dihing_river_review.png`**: River attribution figure used in Slide 5.
+- **`figures/C_classification.png`**: Final analysis figure for quick viewing.
+- **`figures/D_classification.png`**: Final analysis figure for quick viewing.
+- **`figures/Dikhou_river_review.png`**: River attribution figure used in Slide 5.
+- **`figures/Disang_river_review.png`**: River attribution figure used in Slide 5.
+- **`figures/coverage_current.png`**: Final analysis figure for quick viewing.
+- **`figures/histogram_current.png`**: Final analysis figure for quick viewing.
+- **`requirements.txt`**: Python libraries required by the analytical script.
+- **`results/README.md`**: Simple explanations of map colours, spreadsheet columns and the numerical tables.
+- **`results/checks.json`**: Checks performed on the actual packaged files, with their scope stated.
+- **`results/classification/C_classification.tif`**: Full resolution final classification, one category per pixel.
+- **`results/classification/D_classification.tif`**: Full resolution final classification, one category per pixel.
+- **`results/grids/C_500m_cells.csv`**: Every assessed square, with eligibility, missing readings and candidate percentage.
+- **`results/grids/C_flagged_cells_UTM46N.geojson`**: The flagged 500 metre squares as geographic shapes.
+- **`results/grids/D_500m_cells.csv`**: Every assessed square, with eligibility, missing readings and candidate percentage.
+- **`results/grids/D_flagged_cells_UTM46N.geojson`**: The flagged 500 metre squares as geographic shapes.
+- **`results/tables/B_minus_A_worldcover_stats.csv`**: Land cover overlap percentages for the earlier July 3 signal.
+- **`results/tables/classification_ledger.csv`**: Area and pixel count in each mutually exclusive accounting category.
+- **`results/tables/date_comparison.csv`**: Date comparison with explicit definitions. Blank entries mean not supplied or not applicable, not zero.
+- **`results/tables/histogram_512.csv`**: Radar value ranges and the number of measured July 27 pixels in each range.
+- **`results/tables/histogram_bin_sensitivity.csv`**: Effect of 256, 512 and 1024 value groups on the diagnostic histogram.
+- **`results/tables/threshold_sensitivity.csv`**: How candidate area and flagged squares change with the threshold.
+- **`results/vectors/C_classification_UTM46N.geojson`**: Final pixel categories converted to geographic polygons.
+- **`results/vectors/D_classification_UTM46N.geojson`**: Final pixel categories converted to geographic polygons.
+- **`src/analyse.py`**: Reproduces classification, added river masks, histogram and sensitivity from supplied inputs. Uses retained grid eligibility records.
+- **`src/verify_package.py`**: Checks that the uploaded files match their recorded fingerprints.
+
+- **`FILE_GUIDE.md`**: this plain language inventory.
+- **`FILE_MANIFEST.csv`**: file sizes and fingerprints for checking downloads.
+
+## Pilot documents and survey files
+
+- [Two-page introduction](docs/Pilot_Public_Brief.pdf)
+- [Public presentation](docs/Pilot_Public_Deck.pdf)
+- [Technical findings](docs/Pilot_Technical_Brief.pdf)
+- [Technical presentation](docs/Pilot_Technical_Deck.pdf)
+- [Methods and agricultural comparisons](docs/Pilot_Methods.pdf)
+- [Browser-readable survey shortlist](results/survey/Survey_16.md) — 16 squares with clickable map pins.
+- [Survey workbook](results/survey/Survey_16.xlsx) — visit categories, coordinates and centre pins.
+- [Comparison table](results/survey/Sivasagar_509_Cell_Cropland_Comparison.csv) — crop overlap and map-specific rank for each flagged square.
+- [Shortlist check](src/check_survey_shortlist.py) — reads the comparison table and prints the 16 locations.
